@@ -8,7 +8,6 @@ Validates the processed QuickCart datasets and creates:
 Run:
     python data_validation.py
 """
-
 from __future__ import annotations
 
 import logging
