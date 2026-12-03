@@ -7,7 +7,6 @@ import pandas as pd
 # ============================================================
 # QUICKCART - POWER BI SETUP
 # ============================================================
-
 DB_HOST = "localhost"
 DB_PORT = 3306
 DB_USER = "root"
