@@ -18,6 +18,7 @@ for row in cursor.fetchall():
     print(row)
 
 
+
 cursor.close()
 conn.close()
 
